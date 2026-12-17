@@ -2,29 +2,20 @@
   "properties": {
     "activities": [
       {
-        "name": "gen_source_data",
         "type": "TridentNotebook",
-        "dependsOn": [],
+        "typeProperties": {
+          "notebookId": "06a43909-d0b4-b7db-4ce9-1e7713b7f26b",
+          "workspaceId": "00000000-0000-0000-0000-000000000000"
+        },
         "policy": {
           "timeout": "0.12:00:00",
           "retry": 0,
           "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
+          "secureInput": false,
+          "secureOutput": false
         },
-        "typeProperties": {
-          "notebookId": "13b7f26b-1e77-4ce9-b7db-d0b406a43909",
-          "workspaceId": "6b2ca383-15b9-4bf8-89c9-18acb4f833b8",
-          "notebookParameters": {
-            "p_simulate_changes": {
-              "value": {
-                "value": "@pipeline().parameters.p_simulate_changes",
-                "type": "Expression"
-              },
-              "type": "int"
-            }
-          }
-        }
+        "name": "gen_source_data",
+        "dependsOn": []
       }
     ],
     "parameters": {
